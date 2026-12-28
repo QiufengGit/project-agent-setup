@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 Git 版本管理"
+  short_description: "跟踪任务与决策，按版本提交科研成果，核对独立仓库与远程同步"
+  default_prompt: "使用 $project-git 检查当前工作区，把本次任务、决策和验证过的成果按版本提交，并核对已授权的远程同步。"
