@@ -1,7 +1,0 @@
-default_permissions = "workspace-agents"
-
-[permissions.workspace-agents]
-extends = ":workspace"
-
-[permissions.workspace-agents.filesystem.":workspace_roots"]
-".agents" = "write"
