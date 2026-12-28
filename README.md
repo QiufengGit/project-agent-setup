@@ -47,7 +47,7 @@ npx skills@1.7.0 add /path/to/project-agent-setup --skill project-workspace --ag
 
 ## 使用
 
-新项目可以先让 `$project-workspace` 初始化工作区。它会建立目录导航，默认启用 Git，并优先沿用已有仓库。
+新项目可以先让 `$project-workspace` 初始化工作区。它会建立目录导航，默认启用 Git，并优先沿用已有仓库。Codex 在受信任的项目中会自动加载 [`.agents/` 读写配置](skills/project-workspace/references/codex-permissions.md)。
 
 - **继续任务**　用 `$project-workspace` 读取上次的任务记录，列出未完成的工作和下一步。
 - **记录决策**　用 `$project-notes` 记下为什么选方案 B，以及哪些实验支持这个决定。
